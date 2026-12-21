@@ -163,11 +163,11 @@ Go up staircase (<)
         will take you to a new dungeon level unless you are at 50 feet
         (dungeon level 1), in which case you will return to the town
         level.  Note that whenever you leave a level (not the town), 
-	you will never find it again.  This means that for all intents 
-	and purposes, any objects on that level are destroyed.  
-	This, however, does not include artifacts, which are
-	preserved and may show up later.  This command takes some energy. 
-	If you have a map, or are in campaign mode, you can use the < key to
+        you will never find it again.  This means that for all intents 
+        and purposes, any objects on that level are destroyed.  
+        This, however, does not include artifacts, which are
+        preserved and may show up later.  This command takes some energy. 
+        If you have a map, or are in campaign mode, you can use the < key to
         travel to an adjacent location while you are on the surface.
         This uses some food and adds to the time, and requires that you
         are Full and near the edge of the wilderness map. You will be
@@ -358,7 +358,7 @@ Cast a spell (m)
         and you may lose a point of constitution.  Since you must read the
         spell from a book, you cannot be blind or confused while casting,
         and there must be some light present.  This command takes 
-		  some energy. You must possess the book or be standing
+        some energy. You must possess the book or be standing
         on the appropriate altar to cast a spell. Note that all classes use this
         command to cast spells. In future versions (p) will be used to prepare
         items to make new magical items.
@@ -406,14 +406,13 @@ Read a scroll (r)
         aborted (by pressing escape), which will stop reading the scroll
         before it disintegrates.  This command takes some energy.
 
-Apply rune (y) or Engrave a rune (^G)
-        Apply a rune from a runestone to an object. Applying runes to
-        objects can have various effects, depending on what type of object it
-	is.  Usually applying 1 or 2 of the same kind of rune to a weapon or
-        armour will have a minor beneficial effect, and 3, 4 or 5 runes will
-        transform the object into a powerful ego-item.  Note that some
-        combinations of runes and objects may result in a cursed object, as
-        opposed to a useful one.
+Apply (y) or Apply (^G) a rune, mushroom, flask or potion
+        Apply an object to another. Applying can have various effects,
+        depending on the types of objects.  Usually applying 1 or 2 of the
+        same kind of rune to a weapon or armour will have a minor beneficial
+        effect, and 3, 4 or 5 runes will transform the object into a powerful
+        ego-item.  Note that some combinations of runes and objects may result
+        in a cursed object, as opposed to a useful one.
         Applying a rune to a potion, scroll, wand, staff, rod, ring or
         amulet will transform it into another kind of object. Some
         transformations significantly upgrade the power of the object,
@@ -444,23 +443,13 @@ Inscribe an object ({)
         appropriate.  These "fake" inscriptions remain all the time, even if 
         the player chooses to add a "real" inscription on top of it later.
 
-        In addition, Angband will occasionally place a "real" inscription on
-        an object for you, normally as the result of your character getting
-        a "feeling" about the item.  All characters will get "feelings" about
-        weapons and armor after carrying them for a while.  Warriors (who 
-        understand weapons and armor best) get the most detailed feelings, 
-        and get them faster than other classes. Rogues (used to handling all 
-        sorts of stolen goods) are also very good, as are paladins (basically
-        warriors who are religious.) Rangers are not so well-versed in 
-        melee weapons, being normally people of the outdoors and the 
-        wilderness who prefer archery and camouflage to heavy metal armor and
-        weaponry, while priests and mages simply are not experienced enough 
-        in matters concerning melee to be able to tell much about an item - 
-        though a priest will realise the extent of his knowledge fairly 
-        quickly, as they are often called upon to fight for their faith and 
-        have learned a little from these experiences and divine insight.
-        Mages, frankly, haven't a clue. But then, they don't need it when 
-        they can learn the spell of Identify very early on in the game.
+        Item sensing (pseudo-identification) can also display a "feeling"
+        in braces. Your class determines the kind of free information: Warriors
+        judge quality, Mages sense power, Rangers discover weapon properties,
+        and Thieves learn value, for example. Press (1) for the full class list,
+        weak checks and sensing limits.
+
+***** [1] classes.txt#Sensing
 
         An item labeled as "{empty}" was found to be out of charges, and an
         item labeled as "{tried}" is a "flavored" item which the character
@@ -701,9 +690,9 @@ Check knowledge (~)
         contents of your home. Normally, once an artifact is "generated",
         and "lost", it can never again be found, and will become "known" to
         the player.  An artifact can never be "lost" until it is "known" 
-	to the player.  Any "known" artifacts not in the possession 
-	of the player will never again be "generated".  
-	The "uniques" are special "unique" monsters which can
+        to the player.  Any "known" artifacts not in the possession 
+        of the player will never again be "generated".  
+        The "uniques" are special "unique" monsters which can
         only be killed once per game.  Certain "objects" come in "flavors",
         and you must determine the effect of each "flavor" once for each
         such type of object, and this command will allow you to display all

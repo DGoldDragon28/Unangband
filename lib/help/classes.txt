@@ -4,6 +4,11 @@
           the first few games it  is  suggested that you choose Istari, to
           allow you to enjoy all aspects of the game without restriction
           until you know which skills you enjoy using the most.
+
+          Your class also determines what information you sense about
+          items. Press (1) for Item Sensing (Pseudo-Identification).
+
+***** [1] classes.txt#Sensing
  
 ***** <Warrior>
           Warrior
@@ -228,4 +233,93 @@
                for casting their intricate spells, they will be penalised
                for wearing gloves or impeding themeselves with too heavy
                armour.
-               
+
+***** <Sensing>
+=== Item Sensing (Pseudo-Identification) ===
+
+Your class determines the kind of information you sense about items,
+not just how well you judge their quality. This partial knowledge is called
+sensing or pseudo-identification. It may appear as a feeling in braces,
+such as {good}, or reveal a property, value, name or set of runes instead.
+It is not generally a substitute for full identification.
+
+--- When sensing happens ---
+
+Ordinary dungeon items receive a class-based sensing check when generated;
+you do not have to carry them around first.
+
+On a weak check, most classes distinguish only {average} from {unusual}.
+Priests still sense curses, Paladins distinguish {magical} from {nonmagical},
+and Shamans distinguish {runed} from {unruned}.
+
+The chance of a strong check is 20% plus 2% per character level, reaching 100%
+at level 40. This chance is the same for every class: 22% at level 1, 40% at
+level 10, 70% at level 25. This is the chance of detailed sensing, not full
+identification.
+
+--- What a strong check reveals ---
+
+Warrior / Istari
+     Detailed quality: average, good, very good or great; excellent or
+     superb ego items; special artifacts; and cursed or broken equipment.
+     Cursed/broken artifacts feel terrible, and cursed/broken egos worthless.
+
+Mage
+     Power category: artifacts, ego items (including higher-power egos),
+     and ordinary magical equipment. Power does not guarantee safety:
+     recognizing an artifact or ego item does not establish curse status.
+
+Priest
+     Curse status, principally cursed versus uncursed. Cursed/broken
+     artifacts feel terrible, and cursed/broken ego items worthless.
+
+Ranger
+     One unknown weapon-related property, such as a slay or brand. This is
+     a property category, not a restriction to bows or melee weapons.
+     If no eligible property remains, gives a lighter quality/curse feeling.
+
+Paladin
+     Magical quality, including detailed grades for good equipment.
+     Bad equipment generally feels nonmagical rather than explicitly cursed
+     or broken. Do not treat {nonmagical} as a guarantee that it is safe.
+
+Thief
+     Value in gold pieces for non-average, non-cursed/broken equipment,
+     without revealing all its properties. Also recognizes average items,
+     curses and breakage, including terrible artifacts and worthless egos.
+
+Archer
+     Full identification of non-artifact launchers and ammunition.
+     Artifact missile equipment instead reveals its name and power category.
+     Other equipment receives a lighter quality/curse assessment.
+
+Shaman
+     Runes on the item, or the fact that it is unruned. Rune knowledge is
+     not the same as knowing all the item's properties.
+
+Bard
+     Base item identity, or an artifact's name. This does not fully reveal
+     an item's enchantments, ego powers or other properties.
+
+Artisan / Warrior Mage / Rogue
+     One unknown non-weapon property, such as a resistance or utility
+     ability. If none remains, gives a lighter quality/curse feeling.
+     Note that Rogue and Thief have different sensing abilities.
+
+--- Limits and learning through use ---
+
+Class sensing applies to weapons, ammunition, armour, jewellery, staves,
+instruments and eligible lights, not to ordinary potion or scroll types.
+Torches are excluded; ordinary nonmagical lanterns are also excluded.
+Rings and amulets suppress some generic quality feelings, so an absence
+of a feeling is not evidence that jewellery is safe or uninteresting.
+
+Simply waiting with an item in your pack does not repeatedly apply the
+class quality check. Periodic sensing instead notices otherwise unobvious
+equipped abilities, such as stealth, searching, slow digestion, regeneration
+and hunger. Its frequency depends on class and level.
+
+Using equipment can separately reveal quality and eventually exact combat
+bonuses, regardless of class. Spells and other identification effects can
+provide further information. With the no-identification birth option,
+items are identified automatically instead of using normal class sensing.

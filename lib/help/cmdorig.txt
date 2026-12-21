@@ -32,7 +32,7 @@
  $  User interface                      ^D  (unused)
  %  (unused)                            ^E  Toggle choice window
  ^  (special - control key)             ^F  Repeat level feeling
- &  (unused)                            ^G  (unused)
+ &  (unused)                            ^G  Apply a rune, potion, etc.
  *  Target monster or location          ^H  (unused)
  (  Load screen dump                    ^I  (special - tab)
  )  Dump reloadable screen dump         ^J  (special - linefeed)

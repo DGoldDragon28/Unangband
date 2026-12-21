@@ -1,3 +1,21 @@
+==== Racial Equipment ====
+
+Labels such as (Orcish), (Troll), and (Elven) are not just descriptions of
+an item's origin. While equipped, these items mark you as a member of the
+corresponding race for certain magical effects; they do not change your
+character's birth race.
+
+For example, an (Orcish) longbow marks you as orcish while you wield it.
+This lets you understand Orc speech and avoid traps that ignore orcs, but
+can conflict with equipment that slays orcs. It does not give the bow the
+Slay Orc ability.
+
+Racial equipment can have stronger enchantments to compensate for its
+racial drawback, but the racial label alone does not guarantee a fixed
+bonus to accuracy or damage. Identify and examine the item to learn its
+bonuses and powers before comparing it with ordinary equipment.
+
+
 ==== Ego Weapons ====
 
 Ego weapons are denoted by the following "names":  

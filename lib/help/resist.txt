@@ -134,6 +134,60 @@ There is no resistance to any of the side-effects of a time attack, or indeed
 to anything but the stunning effects of a gravity attack.
 
 
+=== Disease ===
+
+The "Disease" (or "Dise") status means that you have a persistent illness,
+not just a temporary condition such as poison. Its effects depend on the
+illness: use Check knowledge (~), then Display self-knowledge (9), to see
+your symptoms and treatment hints.
+
+Most diseases flare up when you enter a newly generated level. A flare-up
+chooses one of your illness's symptoms: it may drain a stat, cause vomiting
+and starvation, consume food, or inflict cuts, stun, poison, hallucinations,
+slowing, blindness, confusion, fear or amnesia. More severe illnesses can
+also curse you, dispel magic, or cause sleep, petrification, paralysis or
+stasis. Disease-induced slowing also drains agility. Some illnesses drain
+hit points, mana or experience over time; hit-point and mana drains also
+prevent the corresponding natural regeneration. Disease does not always
+cause direct hit-point damage or stop healing: that depends on its symptoms.
+Further disease attacks can trigger an existing illness immediately.
+
+The status colour indicates the type of illness. If several types apply,
+the first matching entry below determines the colour:
+
+    Dark grey  Black breath: can worsen and requires a special remedy.
+    Violet     Hard-to-treat viruses: symptoms can return after treatment.
+    Light red  Unnatural parasites: can flare up while you remain on a
+               level, and may hatch painfully, causing damage.
+    Red        Morgoth's curse: makes symptoms stronger.
+    Orange     Plague: can mutate, changing its symptoms.
+    Yellow     Minor ailments: may subside naturally when disease is
+               processed as time passes or on entering a new level.
+    Green      Other persistent illnesses.
+
+Resting is not a general cure. In particular, ordinary illnesses do not
+wear off simply by waiting on the same level. Cure Minor Disease treats
+minor ailments; Cure Disease also treats ordinary illnesses, but is not a
+universal cure for plague, parasites, curses or hard-to-treat viruses.
+An appropriate disease remedy can remove a symptom; for a minor ailment,
+treating one matching symptom is enough. Otherwise, treating all symptoms
+can cure the illness, except that hard-to-treat viruses can develop new
+symptoms and black breath requires its special cure. Merely healing lost
+hit points or clearing a temporary condition need not remove its cause.
+
+Special causes have their own treatments: Cure Plague for plague,
+destroying the parasite for unnatural parasites, removing the powerful
+curse for Morgoth's curse, and powerful healing such as *Healing* or Life
+for hard-to-treat viruses. Combined illnesses may need several treatments.
+Incurable illnesses cannot be completely removed.
+
+Disease resistance reduces damage from disease attacks to between 6/7 and
+6/12 of normal and prevents those attacks from adding or worsening an
+illness. It does not cure an existing illness or prevent an attack from
+triggering its symptoms. High constitution reduces the severity of an
+unresisted disease attack, but is not immunity.
+
+
 === A note on speed ===
 
 Monsters which do not move at normal speed generally move "slowly" (-10 to
