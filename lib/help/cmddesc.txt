@@ -443,11 +443,25 @@ Inscribe an object ({)
         appropriate.  These "fake" inscriptions remain all the time, even if 
         the player chooses to add a "real" inscription on top of it later.
 
-        Item sensing (pseudo-identification) can also display a "feeling"
-        in braces. Your class determines the kind of free information: Warriors
-        judge quality, Mages sense power, Rangers discover weapon properties,
-        and Thieves learn value, for example. Press (1) for the full class list,
-        weak checks and sensing limits.
+        In addition, Angband will occasionally place a "real" inscription on
+        an object for you, normally as the result of your character getting
+        a "feeling" about the item.  All characters will get "feelings" about
+        weapons and armor after carrying them for a while.  Warriors (who
+        understand weapons and armor best) get the most detailed feelings,
+        and get them faster than other classes. Rogues (used to handling all
+        sorts of stolen goods) are also very good, as are paladins (basically
+        warriors who are religious.) Rangers are not so well-versed in
+        melee weapons, being normally people of the outdoors and the
+        wilderness who prefer archery and camouflage to heavy metal armor and
+        weaponry, while priests and mages simply are not experienced enough
+        in matters concerning melee to be able to tell much about an item -
+        though a priest will realise the extent of his knowledge fairly
+        quickly, as they are often called upon to fight for their faith and
+        have learned a little from these experiences and divine insight.
+        Mages, frankly, haven't a clue. But then, they don't need it when
+        they can learn the spell of Identify very early on in the game.
+
+        Press (1) for the full class list, weak checks and sensing limits.
 
 ***** [1] classes.txt#Sensing
 
