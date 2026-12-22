@@ -11252,7 +11252,7 @@ static bool possible_doorway(int y, int x)
  */
 static bool try_door(int y, int x)
 {
-	/* possible_doorway() checks all four neighbors. */
+	/* Exclude the map border so possible_doorway() can safely check all four neighbors. */
 	if (!in_bounds_fully(y, x)) return (FALSE);
 
 	/* Ignore walls */
