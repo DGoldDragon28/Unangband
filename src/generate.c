@@ -11252,11 +11252,11 @@ static bool possible_doorway(int y, int x)
  */
 static bool try_door(int y, int x)
 {
-	/* Paranoia */
-	if (!in_bounds(y, x)) return (FALSE);
+	/* possible_doorway() checks all four neighbors. */
+	if (!in_bounds_fully(y, x)) return (FALSE);
 
 	/* Ignore walls */
-	if (!(f_info[cave_feat[y][x]].flags1 & (FF1_WALL))) return (FALSE);
+	if (f_info[cave_feat[y][x]].flags1 & (FF1_WALL)) return (FALSE);
 
 	/* Ignore room grids */
 	if (cave_info[y][x] & (CAVE_ROOM)) return (FALSE);
